@@ -20,6 +20,7 @@
     * [&lt;== Treatment](#-treatment)
     * [&lt;== Measurement](#-measurement-1)
 * [Other](#other)
+* [Validation result levels](#Validation-result-levels
 
 # Format Conventions
 - `name` a column in a worksheet with the name `name` 
@@ -99,3 +100,8 @@ The validation report should report on the following aspects of the conformity o
 
 # Other 
 - [ ] ???
+
+# Validation result levels
+- **error** this is an error based on structure, content, or consistency between metadata and / or data file(s) which will result in incorrect metadata. Examples will be missing metadata of treatment levels in the. **These need to be fixed before export!**
+- **warning** a warning that inconsistencies were detected, but the metadata **can** be correct. **These should be checked before export!**
+- **note** an information of an issue which can (or can not be) an error. This is a softer form of a **warning** but should also be looked at.
