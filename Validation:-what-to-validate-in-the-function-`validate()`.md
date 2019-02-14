@@ -19,8 +19,8 @@
     * [&lt;== DataFileMetaData](#-datafilemetadata-2)
     * [&lt;== Treatment](#-treatment)
     * [&lt;== Measurement](#-measurement-1)
-* [Other](#other)
-* [Validation result levels](#Validation-result-levels
+* [Other Validity Checks](#Other-Validity-Checks)
+* [Validation result levels](#Validation-result-levels)
 
 # Format Conventions
 - `name` a column in a worksheet with the name `name` 
@@ -98,7 +98,7 @@ The validation report should report on the following aspects of the conformity o
 ### <== Measurement
 - [ ] type checks of `columnName` compared to `type`
 
-# Other 
+# Other Validity Checks
 - [ ] ???
 
 # Validation result levels
