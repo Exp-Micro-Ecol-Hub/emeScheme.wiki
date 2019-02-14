@@ -1,5 +1,7 @@
 # Content
 
+* [Format Conventions](#format-conventions)
+* [Introduction](#introduction)
 * [Structural / Formal validity](#structural--formal-validity)
 * [Metadata Consistency within and between worksheets](#metadata-consistency-within-and-between-worksheets)
   * [Experiment](#experiment)
@@ -15,7 +17,9 @@
     * [&lt;== data file](#-data-file)
   * [data file](#data-file)
     * [&lt;== DataFileMetaData](#-datafilemetadata-2)
-* [Other aspects](#other-aspects)
+    * [&lt;== Treatment](#-treatment)
+    * [&lt;== Measurement](#-measurement-1)
+* [Other](#other)
 
 # Format Conventions
 - `name` a column in a worksheet with the name `name` 
@@ -93,3 +97,5 @@ The validation report should report on the following aspects of the conformity o
 ### <== Measurement
 - [ ] type checks of `columnName` compared to `type`
 
+# Other 
+- [ ] ???
