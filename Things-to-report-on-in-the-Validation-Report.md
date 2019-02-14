@@ -13,7 +13,7 @@ The validation report should report on the following aspects of the conformity o
 - [X] `suggestedValues` check if values are in `suggestedValues`
 - [X] `allowedValues` check if values are in allowedValues
 
-# Internal Data Consistency
+# Metadata Consistency within and between worksheets
 
 ## Experiment
 
@@ -24,6 +24,13 @@ The validation report should report on the following aspects of the conformity o
 ## Treatment
 
 - [ ] 
+
+## Measurement
+
+## DataExtraction
+
+## DataFileMetaData
+
 # Metadata <-> Data File Consistency
 
 # Other aspects
