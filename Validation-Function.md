@@ -87,7 +87,10 @@ The validation report should report on the following aspects of the conformity o
 - [ ] ???
 
 ### <== DataFileMetaData
-- [ ] `Treatment$parameter` is in `DataFileMetaData$mappingColumn`
+- [X] `Treatment$parameter` is in `DataFileMetaData$mappingColumn`
+
+      * 0: everything OK
+      * 2: otherwise
 
 ## Measurement
 - [X] `type`: conversion from `character` to specified type possible
@@ -101,10 +104,23 @@ The validation report should report on the following aspects of the conformity o
       * 2: not in suggested values
 
 - [X] `name` is unique
+
+      * 0: all unique
+      * 3: not unique
+
 - [X] `measuredFrom` is "raw", "NA" or in `name`
 
+      * 0: is in set
+      * 3: is not in set
+
 ### <== DataFileMetaData
-- [ ] `Measurement$variable` is in `DataFileMetaData$mappingColumn`
+- [X] `Measurement$variable` is in `DataFileMetaData$mappingColumn`
+
+      * 0: everything OK
+      * 2: otherwise
+
+
+
 
 ### <== DataExtractionName
 - [ ] `dataExtractionName` is "none", "NA", or in `DataExtraction$name`
@@ -137,12 +153,20 @@ The validation report should report on the following aspects of the conformity o
       * 3: not in allowed values
 
 - [X] `dataFileName` exists
+- [X] if `type` == "datetime", `description` has contain format information. The validity will be tested together with the data
+
+      * 0: all specified
+      * 3: at least one not given
+
+### <== Measurement
 - [ ] if `columnData` == "Measurement", `mappingColumn` has to be in `Measurement$name`
+
+### <== Measurement
 - [ ] if `columnData` == "Treatment", `mappingColumn` has to be in `Treatment$name`
-- [ ] if `type` == "datetime", `description` has contain format information ("ymd" in different orders for date, "hms" in different orders for time, and the combination of "ddd_ttt" or "dddttt" where ddd represents the date part and ttt represents the time part.
 
 ### <== data file
 - [ ] `columnName` has to be in the data file `dataFileName`
+- [ ] the date, time and date time can be converted using the format specifications in `description`
 
 ## data file
 - [ ] ranges of numeric columns
