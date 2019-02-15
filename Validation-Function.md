@@ -39,28 +39,69 @@ The validation report should report on the following aspects of the conformity o
 - [X] Format correct
 - [X] Names correct
 - [X] All Sheets present
-- [X] `type`: conversion from `character` to specified type possible
-- [X] `suggestedValues` check if values are in `suggestedValues`
-- [X] `allowedValues` check if values are in allowedValues
 
 # Metadata Consistency within and between worksheets
 
 ## Experiment
+- [X] `type`: conversion from `character` to specified type possible
+
+      * 0: everything OK
+      * 3: otherwise
+
+- [X] `suggestedValues` check if values are in `suggestedValues`
+
+      * 0: all, in suggested values
+      * 2: not in suggested values
+
 - [ ] ???
 
 ## Species
+- [X] `type`: conversion from `character` to specified type possible
+
+      * 0: everything OK
+      * 3: otherwise
+
+- [X] `suggestedValues` check if values are in `suggestedValues`
+
+      * 0: all, in suggested values
+      * 2: not in suggested values
 
 - [X] `name` in species database and report score (using `taxize::gnr_resolve()`)
 
+      * 0: species names are equal to the matched names
+      * 2: one or more have a score of less than -.7 - likely typo
+      * 2: one or more is not found
+
+
 ## Treatment
+- [X] `type`: conversion from `character` to specified type possible
+
+      * 0: everything OK
+      * 3: otherwise
+
+- [X] `suggestedValues` check if values are in `suggestedValues`
+
+      * 0: all, in suggested values
+      * 2: not in suggested values
+
 - [ ] ???
 
 ### <== DataFileMetaData
 - [ ] `Treatment$parameter` is in `DataFileMetaData$mappingColumn`
 
 ## Measurement
-- [ ] `name` is unique
-- [ ] `measuredFrom` is "raw", "NA" or in `name`
+- [X] `type`: conversion from `character` to specified type possible
+
+      * 0: everything OK
+      * 3: otherwise
+
+- [X] `suggestedValues` check if values are in `suggestedValues`
+
+      * 0: all, in suggested values
+      * 2: not in suggested values
+
+- [X] `name` is unique
+- [X] `measuredFrom` is "raw", "NA" or in `name`
 
 ### <== DataFileMetaData
 - [ ] `Measurement$variable` is in `DataFileMetaData$mappingColumn`
@@ -69,14 +110,33 @@ The validation report should report on the following aspects of the conformity o
 - [ ] `dataExtractionName` is "none", "NA", or in `DataExtraction$name`
 
 ## DataExtraction
-- [ ] `name` is unique
+- [X] `type`: conversion from `character` to specified type possible
+
+      * 0: everything OK
+      * 3: otherwise
+
+- [X] `suggestedValues` check if values are in `suggestedValues`
+
+      * 0: all, in suggested values
+      * 2: not in suggested values
+
+- [X] `name` is unique
 
 ### <== Measurement
 - [ ] `name` is in `Measurement$dataExtractionName`
 
 ## DataFileMetaData
+- [X] `type`: conversion from `character` to specified type possible
+
+      * 0: everything OK
+      * 3: otherwise
+
+- [X] `allowedValues` check if values are in allowedValues
+
+      * 0: all, in suggested values
+      * 3: not in allowed values
+
 - [X] `dataFileName` exists
-- [ ] `columnData` is in the 'allowedValues`
 - [ ] if `columnData` == "Measurement", `mappingColumn` has to be in `Measurement$name`
 - [ ] if `columnData` == "Treatment", `mappingColumn` has to be in `Treatment$name`
 - [ ] if `type` == "datetime", `description` has contain format information ("ymd" in different orders for date, "hms" in different orders for time, and the combination of "ddd_ttt" or "dddttt" where ddd represents the date part and ttt represents the time part.
