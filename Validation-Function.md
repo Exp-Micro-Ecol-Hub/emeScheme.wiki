@@ -123,7 +123,7 @@ The validation report should report on the following aspects of the conformity o
 
 
 ### <== DataExtractionName
-- [ ] `dataExtractionName` is "none", "NA", or in `DataExtraction$name`
+- [X] `dataExtractionName` is "none", "NA", or in `DataExtraction$name`
 
 ## DataExtraction
 - [X] `type`: conversion from `character` to specified type possible
@@ -139,7 +139,7 @@ The validation report should report on the following aspects of the conformity o
 - [X] `name` is unique
 
 ### <== Measurement
-- [ ] `name` is in `Measurement$dataExtractionName`
+- [X] `name` is in `Measurement$dataExtractionName`
 
 ## DataFileMetaData
 - [X] `type`: conversion from `character` to specified type possible
@@ -158,11 +158,8 @@ The validation report should report on the following aspects of the conformity o
       * 0: all specified
       * 3: at least one not given
 
-### <== Measurement
-- [ ] if `columnData` == "Measurement", `mappingColumn` has to be in `Measurement$name`
-
-### <== Measurement
-- [ ] if `columnData` == "Treatment", `mappingColumn` has to be in `Treatment$name`
+### <== Measurement & Treatment
+- [X] if `columnData` == "Measurement", `mappingColumn` has to be in `Measurement$name` & if `columnData` == "Treatment", `mappingColumn` has to be in `Treatment$name`
 
 ### <== data file
 - [ ] `columnName` has to be in the data file `dataFileName`
