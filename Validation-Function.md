@@ -162,7 +162,7 @@ The validation report should report on the following aspects of the conformity o
 - [X] if `columnData` == "Measurement", `mappingColumn` has to be in `Measurement$name` & if `columnData` == "Treatment", `mappingColumn` has to be in `Treatment$name`
 
 ### <== data file
-- [ ] `columnName` has to be in the data file `dataFileName`
+- [X] `columnName` has to be in the data file `dataFileName`
 - [ ] the date, time and date time can be converted using the format specifications in `description`
 
 ## data file
