@@ -171,7 +171,7 @@ The validation report should report on the following aspects of the conformity o
 - [ ] ???
 
 ### <== DataFileMetaData
-- [ ] column names have to be in `DataFileName$columnName`
+- [ ] column names of `DataFileMetaData$dataFileName` have to be in `DataFileMetaData$columnName` with correct `DataFileMetaData$dataFileName`
 
 ### <== Treatment
 - [ ] the **values** in the column describing the treatment (i.e. treatment levels) have to be in the column `Treatment$treatmentLevel` of the corresponding `Treatment$parameter`
