@@ -180,7 +180,7 @@ The validation report should report on the following aspects of the conformity o
 - [ ] type checks of `columnName` compared to `type`
 
 # Other Validity Checks
-- [ ] ???
+- [ ] Check each dataset for duplicated rows, alert to their presence.
 
 # Validation result levels
 - **error** this is an error based on structure, content, or consistency between metadata and / or data file(s) which will result in incorrect metadata. Examples will be missing metadata of treatment levels in the. **These need to be fixed before export!**
